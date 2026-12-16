@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новогодний антизабыватель · Сотка</title>
+<meta name="description" content="Зимний адвент для 9–11 классов. Одиннадцать окошек на каникулы с короткой практикой и подарками.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/winter.css">
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><img src="assets/logo-mark.svg" alt="" width="36" height="36"><img src="assets/logo-type.svg" alt="Сотка" width="82" height="20"></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <details class="nav-item"><summary>ЕГЭ</summary><div><a href="https://sotkaonline.ru/ege">Подготовка к ЕГЭ</a></div></details>
+      <details class="nav-item"><summary>ОГЭ</summary><div><a href="https://sotkaonline.ru/oge">Подготовка к ОГЭ</a></div></details>
+      <details class="nav-item"><summary>Средняя школа</summary><div><a href="https://sotkaonline.ru/middleschool">5–8 классы</a></div></details>
+      <details class="nav-item"><summary>Начальная школа</summary><div><a href="https://sotkaonline.ru/primaryschool">1–4 классы</a></div></details>
+      <details class="nav-item"><summary>Другие направления</summary><div><a href="https://sotkaonline.ru/olympiads">Олимпиады</a><a href="https://sotkaonline.ru/blog">Блог</a></div></details>
+      <details class="nav-item"><summary>О нас</summary><div><a href="https://sotkaonline.ru/about">О Сотке</a><a href="https://sotkaonline.ru/about/reviews">Отзывы</a><a href="https://sotkaonline.ru/about/media">Мы в СМИ</a><a href="https://sotkaonline.ru/about/questions">Вопросы и ответы</a></div></details>
+      <a href="https://sotkaonline.ru/about/tariffs">Тарифы</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-blue" href="https://sotkaonline.ru/about/tariffs">Купить</a>
+      <a class="button button-light desktop-login" href="https://platform.sotkaonline.ru/"><img src="assets/login.svg" alt="" width="20" height="20">Войти</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wide winter-hero" aria-labelledby="hero-title">
+    <div class="winter-hero-art"><img class="winter-hero-image" src="assets/winter-cover.png" alt="" width="1024" height="575"></div>
+    <div class="winter-hero-copy">
+      <div class="advent-tags"><span class="tag">Зимний адвент для 9–11 классов</span><span class="tag">2026 / 27</span></div>
+      <h1 id="hero-title">Новогодний антизабыватель</h1>
+      <p>Одиннадцать окошек на каникулы. За каждым — короткая практика, заслуженный выходной или подарок по твоим предметам.</p>
+      <div class="winter-hero-actions">
+        <a class="button button-white hero-start" href="#setup">Собрать мой календарь</a>
+        <a class="button button-light" href="#diagnostic">Бесплатная диагностика</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="content section-space" id="setup">
+    <div class="setup-heading">
+      <div>
+        <h2>Какой предмет повторим?</h2>
+        <p>Выбери экзамен и предмет, затем открой любой день календаря. Твой прогресс сохранится в этом браузере.</p>
+      </div>
+      <fieldset class="exam-switch" id="exam">
+        <legend class="sr-only">Экзамен</legend>
+        <label><input type="radio" name="exam" value="oge" checked><span>Я сдаю ОГЭ</span></label>
+        <label><input type="radio" name="exam" value="ege"><span>Я сдаю ЕГЭ</span></label>
+      </fieldset>
+    </div>
+    <div id="choices" role="radiogroup" aria-label="Предмет">
+        <label class="subject-choice"><input type="radio" name="subject" value="math"><span class="subject-icon" style="--subject-color:#1455ff"><img src="assets/subjects/math.svg" alt="" width="16" height="16"></span>Математика</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="ru"><span class="subject-icon" style="--subject-color:#ff5c8a"><img src="assets/subjects/ru.svg" alt="" width="13" height="13"></span>Русский язык</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="bio"><span class="subject-icon" style="--subject-color:#22a45d"><img src="assets/subjects/bio.svg" alt="" width="16" height="16"></span>Биология</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="soc"><span class="subject-icon" style="--subject-color:#8a5cf6"><img src="assets/subjects/soc.svg" alt="" width="16" height="16"></span>Обществознание</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="chem"><span class="subject-icon" style="--subject-color:#12a9c0"><img src="assets/subjects/chem.svg" alt="" width="16" height="16"></span>Химия</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="eng"><span class="subject-icon" style="--subject-color:#f5a000"><img src="assets/subjects/eng.svg" alt="" width="16" height="16"></span>Английский</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="phy"><span class="subject-icon" style="--subject-color:#ff6a3d"><img src="assets/subjects/phy.svg" alt="" width="16" height="16"></span>Физика</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="it"><span class="subject-icon subject-icon--rotated" style="--subject-color:#070732"><img src="assets/subjects/it.svg" alt="" width="16" height="16"></span>Информатика</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="hist"><span class="subject-icon" style="--subject-color:#b8742a"><img src="assets/subjects/hist.svg" alt="" width="16" height="16"></span>История</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="lit"><span class="subject-icon" style="--subject-color:#d6459c"><img src="assets/subjects/lit.svg" alt="" width="16" height="16"></span>Литература</label>
+        <label class="subject-choice"><input type="radio" name="subject" value="geo"><span class="subject-icon subject-icon--geography" style="--subject-color:#1aa37a"><img src="assets/subjects/geo.svg" alt="" width="24" height="24"></span>География</label>
+    </div>
+    <section class="advent-calendar" id="calendar" hidden>
+      <h2 id="calendar-subject"></h2>
+      <p id="progress"></p>
+      <div class="calendar-days" id="days"></div>
+      <div id="reward"></div>
+    </section>
+  </section>
+
+  <section class="wide section-space winter-offers" id="diagnostic">
+    <article class="winter-offer winter-diagnostic">
+      <p class="winter-badge">Подарок от Сотки · бесплатно</p>
+      <h2>Узнай, что мешает тебе набрать больше баллов</h2>
+      <p>За 40 минут выясни, какие темы ты уже знаешь, где теряешь баллы и что повторять в первую очередь. Получи свой план подготовки и перестань тратить время на то, что уже умеешь.</p>
+      <ol class="winter-steps">
+        <li><span class="diagnostic-icon"><img src="assets/diagnostic/video-line.svg" alt="" width="24" height="24"></span><div><strong>Видеозвонок с куратором</strong><p>Около 40 минут, живое общение.</p></div></li>
+        <li><span class="diagnostic-icon"><img src="assets/diagnostic/file-list-line.svg" alt="" width="24" height="24"></span><div><strong>Интерактивный мини-тест</strong><p>Определим сильные стороны и пробелы в знаниях.</p></div></li>
+        <li><span class="diagnostic-icon"><img src="assets/diagnostic/calendar-line.svg" alt="" width="24" height="24"></span><div><strong>Персональный план</strong><p>Поймёшь, какие темы закрыть и как выстроить эффективную подготовку.</p></div></li>
+      </ol>
+      <p class="winter-note">Готовый план останется у тебя — готовься с «Соткой» или самостоятельно.</p>
+      <a class="button button-blue" href="https://sotkaonline.ru/s/0uAqHDU8" target="_blank" rel="noopener">Получить бесплатную диагностику</a>
+    </article>
+
+    <article class="winter-offer winter-certificate">
+      <div class="certificate-caption">
+        <span class="tag">Новогоднее предложение</span>
+        <h2>Новогодний сертификат от Сотки</h2>
+      </div>
+      <div class="certificate-details">
+        <p>Для тех, кто уже готов начать полноценное обучение</p>
+        <div class="winter-discount">
+          <p class="winter-promo"><span>Скидка по промокоду</span><button class="winter-code" type="button" data-promo="SOTKA_HNY">SOTKA_HNY</button></p>
+          <p class="winter-copy-status" role="status"></p>
+          <ul class="winter-rates">
+            <li><strong>−10%</strong><span>на годовой тариф</span></li>
+            <li><strong>−15%</strong><span>на месячные тарифы</span></li>
+          </ul>
+        </div>
+        <a class="button button-white" href="https://sotkaonline.ru/about/tariffs">Выбрать тариф и применить промокод</a>
+      </div>
+      <div class="certificate-art"><img class="winter-certificate-image" src="assets/winter-certificate.png" alt="" width="1024" height="817"></div>
+    </article>
+  </section>
+</main>
+
+<dialog class="day-panel" id="panel" aria-labelledby="day-title">
+  <div class="panel-header">
+    <div><p id="day-meta"></p><h2 id="day-title" tabindex="-1"></h2></div>
+    <button class="panel-close" type="button" aria-label="Закрыть">×</button>
+  </div>
+  <div id="inside"></div>
+</dialog>
+
+<script src="js/bank.js"></script>
+<script src="js/app.js"></script>
+<script src="js/offers.js"></script>
+</body>
+</html>
